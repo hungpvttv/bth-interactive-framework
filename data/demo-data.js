@@ -1,7 +1,21 @@
-window.BTH_DEMO_DATA = [
-  { name: "Nguyễn Minh An", role: "Lãnh đạo cơ quan", place: "Thanh Hóa" },
-  { name: "Trần Thu Hà", role: "Chuyên viên", place: "Nghệ An" },
-  { name: "Lê Quốc Bình", role: "Trưởng phòng", place: "Hà Tĩnh" },
-  { name: "Phạm Ngọc Lan", role: "Phó trưởng phòng", place: "Ninh Bình" },
-  { name: "Đỗ Thành Nam", role: "Chuyên viên", place: "Quảng Trị" }
+window.BTH_DATA = [
+{kind:"congchuc",no:1,code:"D.QL.20080",name:"Chánh Văn phòng",level:"Trung ương, tỉnh, xã",group:"Vị trí lãnh đạo, quản lý áp dụng chung"},
+{kind:"congchuc",no:2,code:"D.QL.20100",name:"Phó Chánh Văn phòng",level:"Trung ương, tỉnh, xã",group:"Vị trí lãnh đạo, quản lý áp dụng chung"},
+{kind:"congchuc",no:3,code:"TP02.QL.10020",name:"Chánh Văn phòng Đảng ủy",level:"Trung ương",group:"Vị trí lãnh đạo, quản lý trong cơ quan của Đảng"},
+{kind:"congchuc",no:4,code:"TP02.QL.10030",name:"Phó Chánh Văn phòng Đảng ủy",level:"Trung ương",group:"Vị trí lãnh đạo, quản lý trong cơ quan của Đảng"},
+{kind:"congchuc",no:18,code:"CP.QL.40030",name:"Trưởng phòng",level:"Trung ương, tỉnh, xã",group:"Vị trí lãnh đạo, quản lý áp dụng chung"},
+{kind:"congchuc",no:19,code:"CP.QL.40040",name:"Phó Trưởng phòng",level:"Trung ương, tỉnh, xã",group:"Vị trí lãnh đạo, quản lý áp dụng chung"},
+{kind:"congchuc",no:797,code:"MT.CM.10761",name:"Chuyên viên",level:"Trung ương",group:"Ngành, lĩnh vực khác"},
+{kind:"vienchuc",no:1,code:"nd232.0001",name:"Người đứng đầu và tương đương của đơn vị sự nghiệp công lập (ĐVSNCL)",level:"Trung ương, tỉnh, xã",group:"Vị trí việc làm viên chức quản lý"},
+{kind:"vienchuc",no:2,code:"nd232.0002",name:"Cấp phó người đứng đầu và tương đương của ĐVSNCL",level:"Trung ương, tỉnh, xã",group:"Vị trí việc làm viên chức quản lý"},
+{kind:"vienchuc",no:3,code:"CP.QL.20310",name:"Trưởng ban, Trưởng phòng, Trưởng khoa, Trưởng trung tâm, Trưởng chi nhánh, Trưởng phân hiệu, Trưởng khu vực và tương đương của ĐVSNCL",level:"Trung ương, tỉnh, xã",group:"Vị trí việc làm viên chức quản lý"},
+{kind:"vienchuc",no:4,code:"CP.QL.20320",name:"Phó trưởng ban, Phó trưởng phòng, Phó trưởng khoa, Phó trưởng trung tâm, Phó trưởng chi nhánh, Phó trưởng phân hiệu, Phó trưởng khu vực và tương đương của ĐVSNCL",level:"Trung ương, tỉnh, xã",group:"Vị trí việc làm viên chức quản lý"},
+{kind:"vienchuc",no:40,code:"nd232.0011",name:"Lưu trữ",level:"Trung ương, tỉnh, xã",group:"Ngành, lĩnh vực nội vụ"},
+{kind:"vienchuc",no:41,code:"nd232.0012",name:"Kiểm định kỹ thuật an toàn lao động",level:"Trung ương, tỉnh, xã",group:"Ngành, lĩnh vực nội vụ"},
+{kind:"vienchuc",no:42,code:"nd232.0013",name:"Tư vấn viên dịch vụ việc làm",level:"Trung ương, tỉnh, xã",group:"Ngành, lĩnh vực nội vụ"},
+{kind:"vienchuc",no:166,code:"nd232.0137",name:"Phát thanh viên",level:"Trung ương, tỉnh, xã",group:"Ngành, lĩnh vực văn hóa, thông tin"},
+{kind:"vienchuc",no:167,code:"nd232.0138",name:"Quay phim",level:"Trung ương, tỉnh, xã",group:"Ngành, lĩnh vực văn hóa, thông tin"},
+{kind:"vienchuc",no:168,code:"nd232.0139",name:"Kỹ thuật ánh sáng",level:"Trung ương, tỉnh, xã",group:"Ngành, lĩnh vực văn hóa, thông tin"},
+{kind:"vienchuc",no:218,code:"CP-DXVL34E61961",name:"Chuyên viên",level:"Trung ương, tỉnh, xã",group:"Ngành, lĩnh vực khác"},
+{kind:"vienchuc",no:316,code:"Đ-TW.17-DXVL2B3C287C",name:"Thủ kho",level:"Trung ương",group:"Vị trí việc làm viên chức hỗ trợ"}
 ];
