@@ -151,3 +151,10 @@
 .bth-stat .bth-bar{background:#e8e1d7}
 .bth-stat:nth-child(1){background:#fff7f5}
 .bth-stat:nth-child(2){background:#fffaf0}
+
+
+/* Desktop hero alignment: pin the 1,113 motif to the content grid's right edge */
+@media(min-width:641px){
+ .bth-mast>.bth-wrap{position:relative}
+ .bth-hero-art{right:0;top:56px;width:410px;height:410px}
+}
