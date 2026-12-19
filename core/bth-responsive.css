@@ -21,3 +21,37 @@
  .bth-hero-art .r2{width:144px;height:144px}
  .bth-art-caption{top:145px}
 }
+
+
+/* Mobile-first readability: slightly larger type for compact phones */
+@media(max-width:640px){
+ .bth-deck{font-size:17px;line-height:1.75;max-width:100%}
+ .bth-mast h1{font-size:clamp(44px,11.5vw,56px);line-height:1.12}
+ .bth-overline{font-size:10px;line-height:1.75}
+ .bth-meta{font-size:9px;line-height:1.7}
+ .bth-section-label{font-size:12px;letter-spacing:.12em}
+ .bth-stat-label{font-size:11px}
+ .bth-stat p{font-size:14px;line-height:1.6}
+ .bth-stat-foot{font-size:12px}
+ .bth-caveat{font-size:14px;line-height:1.7}
+ .bth-explain-grid>p{font-size:17px;line-height:1.8}
+ .bth-search-head p{font-size:15px;line-height:1.7}
+ .bth-searchbox input{font-size:15px}
+ .bth-results-top{font-size:12px}
+ .bth-group-title{font-size:14px;line-height:1.55}
+ .bth-group-count{font-size:12px}
+ .bth-result-name{font-size:15px;line-height:1.6}
+ .bth-result-code,.bth-result-level{font-size:13px;line-height:1.65}
+ .bth-tag{font-size:10px}
+ .bth-source-note{font-size:14px;line-height:1.75}
+ .bth-source-links a{font-size:14px}
+ .bth-endnote{font-size:11px;line-height:1.6}
+}
+@media(max-width:380px){
+ .bth-wrap{width:calc(100% - 30px)}
+ .bth-deck{font-size:16px}
+ .bth-mast h1{font-size:43px}
+ .bth-stat p,.bth-explain-grid>p,.bth-source-note{font-size:13px}
+ .bth-result-name{font-size:14px}
+ .bth-result-code,.bth-result-level{font-size:12px}
+}
