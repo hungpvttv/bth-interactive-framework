@@ -31,15 +31,17 @@
   <p class="bth-caveat">Lưu ý: Đây là danh mục trong <b>dự thảo Nghị quyết</b> đang được lấy ý kiến, không phải danh mục đã có hiệu lực thi hành. Số lượng trên là số mục vị trí được đánh số, không phải chỉ tiêu biên chế.</p>
 </section>
 <section class="bth-explain">
- <div class="bth-wrap bth-explain-grid"><div><div class="bth-section-label light">CẤU TRÚC DỮ LIỆU <span>02 / 03</span></div><h2>Hai nhóm vị trí,<br><em>một hệ thống tra cứu</em></h2></div><p>Danh mục được chia thành vị trí việc làm công chức và vị trí việc làm viên chức. Mỗi dòng dữ liệu giữ nguyên mã, tên vị trí, cấp áp dụng và ghi chú theo phụ lục gốc.</p></div>
+ <div class="bth-wrap bth-explain-grid"><div><div class="bth-section-label light">CẤU TRÚC DỮ LIỆU <span>02 / 03</span></div><h2>Hai nhóm vị trí,<br><em>một hệ thống tra cứu</em></h2></div><p>Hai phụ lục tạo nên một bức tranh tổng thể về cơ cấu vị trí việc làm trong khu vực công. Từ nhóm lãnh đạo, quản lý đến chuyên môn, nghiệp vụ và hỗ trợ — mỗi vị trí được định danh bằng mã và phạm vi áp dụng cụ thể.</p></div>
 </section>
 <section class="bth-wrap bth-search-section" id="tra-cuu">
  <div class="bth-section-label">TRA CỨU DANH MỤC <span>03 / 03</span></div>
  <div class="bth-search-head"><div><h2>Tìm vị trí việc làm</h2><p>Tra cứu theo tên gọi, mã vị trí hoặc cấp áp dụng.</p></div><span class="bth-total-pill">1.113 mục trong tài liệu</span></div>
- <div class="bth-controls">
-  <label class="bth-searchbox"><span>⌕</span><input id="q" type="search" placeholder="Ví dụ: kế toán, giáo viên, CP.CM..." autocomplete="off"></label>
-  <select id="kind" aria-label="Nhóm vị trí"><option value="all">Tất cả nhóm</option><option value="congchuc">Công chức</option><option value="vienchuc">Viên chức</option></select>
-  <select id="level" aria-label="Cấp áp dụng"><option value="all">Tất cả cấp</option><option>Trung ương</option><option>Tỉnh</option><option>Xã</option></select>
+ <div class="bth-searchbar">
+  <label class="bth-searchbox"><span>⌕</span><input id="q" type="search" placeholder="Nhập tên hoặc mã vị trí việc làm..." autocomplete="off"></label>
+  <details class="bth-filter"><summary>☷ Bộ lọc</summary><div class="bth-filter-panel">
+   <label>Nhóm vị trí<select id="kind" aria-label="Nhóm vị trí"><option value="all">Tất cả nhóm</option><option value="congchuc">Công chức</option><option value="vienchuc">Viên chức</option></select></label>
+   <label>Cấp áp dụng<select id="level" aria-label="Cấp áp dụng"><option value="all">Tất cả cấp</option><option>Trung ương</option><option>Tỉnh</option><option>Xã</option></select></label>
+  </div></details>
  </div>
  <div class="bth-results-top"><span id="result-count">Một số mục tiêu biểu từ phụ lục</span><span>Chọn một dòng để xem chi tiết</span></div>
  <div id="results" class="bth-results"></div>
