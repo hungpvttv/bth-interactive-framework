@@ -1,28 +1,6 @@
-(() => {
-  "use strict";
-  const search = document.getElementById("bth-search");
-  const tbody = document.getElementById("bth-table-body");
-  const count = document.getElementById("result-count");
-  if (!search || !tbody || !count) return;
-  const rows = Array.isArray(window.BTH_DEMO_DATA) ? window.BTH_DEMO_DATA : [];
-  const render = (query = "") => {
-    const q = query.trim().toLocaleLowerCase("vi");
-    const filtered = rows.filter(item =>
-      [item.name, item.role, item.place].join(" ").toLocaleLowerCase("vi").includes(q)
-    );
-    tbody.replaceChildren();
-    filtered.forEach((item, index) => {
-      const tr = document.createElement("tr");
-      [String(index + 1), item.name, item.role, item.place].forEach(value => {
-        const td = document.createElement("td");
-        td.textContent = value;
-        tr.appendChild(td);
-      });
-      tbody.appendChild(tr);
-    });
-    count.textContent = filtered.length + " kết quả";
-  };
-  search.addEventListener("input", () => render(search.value));
-  render();
-  // v1: không gửi postMessage vì CMS hiện không có mã tiếp nhận ở trang cha.
+(function(){
+const data=window.BTH_DATA||[],q=document.getElementById("q"),kind=document.getElementById("kind"),level=document.getElementById("level"),box=document.getElementById("results"),count=document.getElementById("result-count");
+const norm=s=>(s||"").toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function render(){const term=norm(q.value.trim()),k=kind.value,l=level.value;const rows=data.filter(x=>(k==="all"||x.kind===k)&&(l==="all"||x.level.toLowerCase().includes(l.toLowerCase()))&&(!term||norm([x.name,x.code,x.level,x.group].join(" ")).includes(term)));count.textContent=rows.length+" kết quả trong dữ liệu đã trích xuất";box.innerHTML=rows.length?rows.map(x=>'<article class="bth-result"><div class="bth-result-no">'+String(x.no).padStart(3,"0")+'</div><div><span class="bth-tag">'+(x.kind==="congchuc"?"CÔNG CHỨC":"VIÊN CHỨC")+'</span><div class="bth-result-name">'+x.name+'</div><div class="bth-result-code">Mã VTVL: '+x.code+' · '+x.group+'</div></div><div class="bth-result-level">'+x.level+'</div></article>').join(""):'<p>Không tìm thấy kết quả trong các mục đã trích xuất.</p>';}
+[q,kind,level].forEach(el=>el.addEventListener("input",render));render();
 })();
