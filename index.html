@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14549a">
+  <meta name="description" content="BTH Interactive Framework — nền tảng sản phẩm báo chí tương tác Báo Thanh Hóa.">
+  <title>BTH Interactive Framework</title>
+  <link rel="stylesheet" href="core/bth-core.css">
+  <link rel="stylesheet" href="core/bth-responsive.css">
+</head>
+<body>
+  <main id="bth-app" class="bth-app">
+    <header class="bth-hero">
+      <div class="bth-container">
+        <p class="bth-eyebrow">BÁO THANH HÓA · INTERACTIVE</p>
+        <h1>BTH Interactive Framework</h1>
+        <p class="bth-lead">Một nền tảng, nhiều sản phẩm báo chí tương tác. Tối ưu cho máy tính, máy tính bảng và điện thoại.</p>
+      </div>
+    </header>
+    <section class="bth-container bth-section" aria-labelledby="demo-title">
+      <div class="bth-section-heading">
+        <div><p class="bth-eyebrow bth-eyebrow--blue">DEMO · COMPONENT 01</p><h2 id="demo-title">Tra cứu dữ liệu mẫu</h2></div>
+        <span class="bth-count" id="result-count" aria-live="polite">0 kết quả</span>
+      </div>
+      <label class="bth-search-label" for="bth-search">Tìm theo tên, chức vụ hoặc địa phương</label>
+      <input id="bth-search" class="bth-search" type="search" placeholder="Nhập từ khóa..." autocomplete="off">
+      <div class="bth-table-wrap" role="region" aria-label="Bảng dữ liệu, có thể cuộn ngang trên màn hình nhỏ" tabindex="0">
+        <table class="bth-table">
+          <thead><tr><th>STT</th><th>Họ và tên</th><th>Chức vụ</th><th>Địa phương</th></tr></thead>
+          <tbody id="bth-table-body"></tbody>
+        </table>
+      </div>
+      <p class="bth-note">Dữ liệu chỉ dùng minh họa chức năng, không phải thông tin nhân sự chính thức.</p>
+    </section>
+    <section class="bth-container bth-section bth-section--alt">
+      <h2>Nguyên tắc của hệ thống</h2>
+      <div class="bth-feature-grid">
+        <article class="bth-feature"><span>01</span><h3>Độc lập</h3><p>Mỗi sản phẩm chạy trong iframe riêng, CSS và JavaScript không can thiệp website mẹ.</p></article>
+        <article class="bth-feature"><span>02</span><h3>Responsive</h3><p>Bố cục thích ứng với màn hình nhỏ; bảng rộng có vùng cuộn riêng.</p></article>
+        <article class="bth-feature"><span>03</span><h3>Tái sử dụng</h3><p>Dùng chung nền tảng, thay dữ liệu và thành phần theo từng câu chuyện.</p></article>
+      </div>
+    </section>
+    <footer class="bth-footer"><div class="bth-container">BTH Interactive Framework · v1.0.0</div></footer>
+  </main>
+  <script src="data/demo-data.js"></script>
+  <script src="core/bth-app.js"></script>
+</body>
+</html>
