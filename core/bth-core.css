@@ -118,3 +118,36 @@
 @keyframes bth-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media(max-width:640px){.bth-quick-cats{gap:6px}.bth-quick-cats button{font-size:12px;padding:8px 12px}.bth-result-group>summary{padding:13px 12px}.bth-group-title{font-size:13px}.bth-group-items{padding:0 9px}.bth-result{grid-template-columns:42px 1fr;gap:9px}.bth-result-level{grid-column:2;text-align:left}.bth-result-name{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.bth-reveal,.bth-stat,.bth-stat .bth-bar i{transition:none!important;animation:none!important;transform:none!important;opacity:1!important}}
+
+
+/* Accent palette: red & yellow */
+:root{
+ --accent-red:#C62828;
+ --accent-red-dark:#A71919;
+ --accent-yellow:#F4C542;
+ --gold:var(--accent-yellow);
+ --blue:var(--accent-red);
+}
+.bth-mark{background:var(--accent-yellow)}
+.bth-overline,.bth-dot,.bth-section-label{color:var(--accent-red)}
+.bth-mast h1 em,.bth-explain h2 em{color:var(--accent-yellow)}
+.bth-ring{border-color:rgba(244,197,66,.48)}
+.bth-big-number{color:var(--accent-yellow)}
+.bth-stat{border-top-color:var(--accent-red)}
+.stat-gold{border-top-color:var(--accent-yellow)}
+.stat-dark{border-top-color:var(--accent-yellow)}
+.bth-stat strong{color:var(--accent-red)}
+.stat-gold strong{color:#9B6A00}
+.stat-dark strong{color:var(--accent-yellow)}
+.bth-bar i{background:var(--accent-red)}
+.stat-gold .bth-bar i{background:var(--accent-yellow)}
+.bth-caveat,.bth-source-note{border-left-color:var(--accent-red)}
+.bth-total-pill{border-color:#e6c65e;color:#936d00;background:#fffaf0}
+.bth-searchbox span,.bth-result-no{color:var(--accent-red)}
+.bth-filter[open] summary{border-color:var(--accent-red)}
+.bth-filter-panel select:focus,.bth-searchbox:focus-within{border-color:var(--accent-red);outline:2px solid #c628281c}
+.bth-tag{background:#fff2d0;color:#8d5d00}
+.bth-source-links a{color:var(--accent-red);border-bottom-color:#e4b6b6}
+.bth-stat .bth-bar{background:#e8e1d7}
+.bth-stat:nth-child(1){background:#fff7f5}
+.bth-stat:nth-child(2){background:#fffaf0}
