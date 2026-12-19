@@ -1,0 +1,14 @@
+@media (max-width: 767px) {
+  .bth-container { width: min(100% - 28px, var(--bth-content-width)); }
+  .bth-section-heading { align-items: start; flex-direction: column; }
+  .bth-feature-grid { grid-template-columns: 1fr; }
+  .bth-table { min-width: 560px; }
+  .bth-table th, .bth-table td { padding: 11px 12px; }
+  .bth-section--alt { padding-inline: 14px; }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .bth-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bth-app *, .bth-app *::before, .bth-app *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
