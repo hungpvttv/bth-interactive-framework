@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Minh họa hệ thống vị trí việc làm khu vực công</title>
+<desc id="desc">Tòa nhà công vụ cách điệu, các nhóm nhân sự và hồ sơ công việc, sử dụng nét vàng và đỏ trên nền trong suốt.</desc>
+<g stroke="#F4C542" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M105 178 280 83l175 95H105Z" fill="#F4C542" fill-opacity=".08"/>
+  <path d="M132 190h296M145 345h270M119 365h322" opacity=".8"/>
+  <path d="M160 205v128m58-128v128m58-128v128m58-128v128m58-128v128" opacity=".88"/>
+  <path d="M140 190h280v14H140z" fill="#F4C542" fill-opacity=".14"/>
+  <path d="M145 344h270v14H145z" fill="#F4C542" fill-opacity=".14"/>
+  <path d="M235 150h90v26h-90z" fill="#F4C542" fill-opacity=".1"/>
+  <path d="M280 92v-22m-8 8h16" opacity=".8"/>
+</g>
+<g stroke="#D83A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 154h74v91H70z" fill="#D83A3A" fill-opacity=".08"/>
+  <path d="M82 174h48m-48 15h37m-37 15h42" opacity=".9"/>
+  <path d="M416 135h74v91h-74z" fill="#D83A3A" fill-opacity=".08"/>
+  <path d="M428 155h48m-48 15h37m-37 15h42" opacity=".9"/>
+</g>
+<g stroke="#F4C542" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="104" cy="290" r="19" fill="#F4C542" fill-opacity=".15"/>
+  <path d="M72 345c3-24 14-36 32-36s29 12 32 36" fill="#F4C542" fill-opacity=".1"/>
+  <circle cx="456" cy="278" r="19" fill="#F4C542" fill-opacity=".15"/>
+  <path d="M424 333c3-24 14-36 32-36s29 12 32 36" fill="#F4C542" fill-opacity=".1"/>
+</g>
+<g stroke="#E7EDF2" stroke-width="2" stroke-linecap="round" opacity=".7">
+  <path d="M104 112 148 88m264 24-44-24M104 112l-20-2m20 2-3-20M412 112l20-2m-20 2 3-20"/>
+  <path d="M185 390h190" opacity=".6"/>
+  <path d="M208 405h144" opacity=".35"/>
+</g>
+<g fill="#D83A3A">
+  <circle cx="84" cy="112" r="6"/><circle cx="432" cy="110" r="6"/>
+  <circle cx="280" cy="47" r="5"/>
+</g>
+<g fill="#F4C542">
+  <circle cx="280" cy="47" r="12" fill-opacity=".14"/>
+  <path d="m280 29 5 10-5 10-5-10 5-10Z"/>
+</g>
+<g stroke="#F4C542" stroke-width="2" opacity=".45">
+  <path d="M48 390h34m396 0h34"/>
+  <path d="M65 407h22m386 0h22"/>
+</g>
+</svg>
