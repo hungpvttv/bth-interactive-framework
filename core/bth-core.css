@@ -158,3 +158,8 @@
  .bth-mast>.bth-wrap{position:relative}
  .bth-hero-art{right:0;top:56px;width:410px;height:410px}
 }
+
+
+/* Transparent vector illustration replaces repeated hero statistic */
+.bth-hero-art{display:flex;align-items:center;justify-content:center;opacity:1}
+.bth-hero-art img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 24px rgba(0,0,0,.12))}
