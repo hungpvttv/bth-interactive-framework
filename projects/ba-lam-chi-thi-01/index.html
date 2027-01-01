@@ -115,12 +115,12 @@ button{font:inherit}
  .bth-hero{text-align:center}
  .bth-kicker,.bth-hero h1,.bth-hero-sub,.bth-hero-note{margin-left:auto;margin-right:auto;text-align:center}
  .bth-hero h1{max-width:100%;width:100%}
- .bth-index{justify-content:center;margin-left:auto;margin-right:auto}
+ .bth-index{justify-content:center;margin-left:auto;margin-right:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;gap:10px}
  .bth-index a{justify-content:center}
  @media(min-width:761px){
   .bth-hero{display:flex;flex-direction:column;align-items:center}
   .bth-kicker,.bth-hero h1,.bth-hero-sub,.bth-hero-note,.bth-index{width:100%}
-  .bth-hero h1{white-space:normal}
+  .bth-hero h1{white-space:normal}\n  .bth-index{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
  }
  /* Căn giữa toàn bộ cụm nội dung đầu trang trên mobile */
  @media(max-width:760px){
