@@ -111,6 +111,23 @@ button{font:inherit}
 .bth-end span{font-size:clamp(13px,1.3vw,16px);letter-spacing:.14em;margin-top:13px}
 @keyframes bth-slogan-glow{from{filter:drop-shadow(0 0 0 rgba(152,27,36,0))}to{filter:drop-shadow(0 0 9px rgba(152,27,36,.2))}}
 .bth-credit{display:none!important}
+ /* Căn giữa toàn bộ cụm nội dung đầu trang trên mobile */
+ @media(max-width:760px){
+  .bth-hero{text-align:center}
+  .bth-kicker,.bth-hero h1,.bth-hero-sub,.bth-hero-note{text-align:center;margin-left:auto;margin-right:auto}
+  .bth-hero h1{width:100%;max-width:100%}
+  .bth-index{justify-items:stretch}
+  .bth-index a{justify-content:center}
+ }
+ /* Dòng chuyển tiếp có mũi tên: không để nhãn bị gãy thành nhiều dòng */
+ .bth-flow{display:flex;flex-wrap:nowrap;white-space:nowrap;justify-content:center;gap:clamp(6px,1vw,12px);font-size:clamp(10px,.95vw,12px);letter-spacing:.09em}
+ .bth-flow:before,.bth-flow:after{flex:1 1 0;width:auto;min-width:12px;max-width:100px}
+ .bth-flow svg{flex:0 0 17px}
+ @media(max-width:760px){
+  .bth-flow{font-size:clamp(9px,2.5vw,11px);letter-spacing:.035em;gap:6px}
+  .bth-flow:before,.bth-flow:after{min-width:10px;max-width:54px}
+  .bth-flow svg{width:15px;height:15px;flex-basis:15px}
+ }
  /* Mobile navigation: two balanced rows */
  @media(max-width:760px){.bth-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bth-index a{min-height:48px;padding:9px 8px;font-size:clamp(11px,3.2vw,14px);gap:6px;letter-spacing:0}.bth-index a span{font-size:clamp(13px,3.5vw,16px)}}
  /* Three stakeholder panels: subtle zoom on hover and when entering viewport */
