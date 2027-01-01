@@ -188,6 +188,66 @@ button{font:inherit}
  .bth-index a{font-size:11px;padding:8px 4px}
 }
 </style>
+
+<style>
+/* Embedded mode: keep the infographic inside the available iframe viewport */
+html.bth-embedded,
+html.bth-embedded body {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+html.bth-embedded .bth-wrap {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  min-height: 0;
+  margin: 0 auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #a87936 #f3eee4;
+}
+html.bth-embedded .bth-wrap::-webkit-scrollbar { width: 8px; }
+html.bth-embedded .bth-wrap::-webkit-scrollbar-track { background: #f3eee4; }
+html.bth-embedded .bth-wrap::-webkit-scrollbar-thumb {
+  background: #a87936;
+  border: 2px solid #f3eee4;
+  border-radius: 10px;
+}
+.bth-scroll-cue {
+  position: fixed;
+  z-index: 9999;
+  right: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100vw - 28px);
+  padding: 10px 14px;
+  border: 1px solid rgba(244,223,158,.65);
+  border-radius: 999px;
+  background: rgba(100,17,22,.94);
+  color: #fff7e9;
+  box-shadow: 0 5px 18px rgba(40,10,12,.24);
+  font: 700 12px/1.2 "Be Vietnam Pro", Arial, sans-serif;
+  cursor: pointer;
+  transition: opacity .2s, transform .2s;
+}
+.bth-scroll-cue span { color: #f4df9e; font-size: 16px; line-height: 1; }
+.bth-scroll-cue[hidden] { display: none !important; }
+.bth-scroll-cue:active { transform: translateY(2px); }
+@media (max-width: 760px) {
+  .bth-scroll-cue { right: 10px; bottom: 10px; padding: 9px 12px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bth-scroll-cue { transition: none; }
+}
+</style>
+
 </head>
 <body>
 <main class="bth-wrap">
@@ -301,6 +361,54 @@ button{font:inherit}
   scheduleReport();
   setTimeout(scheduleReport, 300);
   setTimeout(scheduleReport, 1000);
+})();
+</script>
+
+
+<script>
+/* Internal scroll fallback for CMS iframes that cannot run a parent resize listener */
+(function () {
+  if (window.self === window.top) return;
+
+  const root = document.documentElement;
+  const scroller = document.querySelector(".bth-wrap");
+  if (!scroller) return;
+
+  root.classList.add("bth-embedded");
+
+  const cue = document.createElement("button");
+  cue.type = "button";
+  cue.className = "bth-scroll-cue";
+  cue.setAttribute("aria-label", "Cuộn xuống để xem tiếp infographic");
+  cue.innerHTML = '<span aria-hidden="true">↓</span> Cuộn để xem tiếp';
+  document.body.appendChild(cue);
+
+  function updateCue() {
+    const maxScroll = scroller.scrollHeight - scroller.clientHeight;
+    const canScroll = maxScroll > 8;
+    const atBottom = scroller.scrollTop >= maxScroll - 12;
+    cue.hidden = !canScroll || atBottom;
+  }
+
+  cue.addEventListener("click", function () {
+    scroller.scrollBy({
+      top: Math.max(260, Math.round(scroller.clientHeight * 0.72)),
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+    });
+  });
+
+  scroller.addEventListener("scroll", updateCue, { passive: true });
+  window.addEventListener("resize", updateCue);
+  window.addEventListener("load", updateCue);
+
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(updateCue);
+    observer.observe(scroller);
+  }
+
+  requestAnimationFrame(updateCue);
+  setTimeout(updateCue, 250);
+  setTimeout(updateCue, 900);
 })();
 </script>
 
