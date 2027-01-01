@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="responsive-embedded-sizing" content="allow-origins=https://baothanhhoa.vn https://www.baothanhhoa.vn">
 <meta name="theme-color" content="#641116">
 <meta name="description" content="Sơ đồ tóm tắt nội dung Chỉ thị số 01/CT-UBND ngày 01/01/2027 của Chủ tịch UBND tỉnh Thanh Hóa – Phong trào thi đua Ba làm.">
 <title>Ba làm – Làm ngay, làm đúng, làm đến cùng | Báo Thanh Hóa</title>
@@ -257,52 +258,36 @@ button{font:inherit}
 </script>
 
 <script>
-/* BTH iframe auto-height: child page -> baothanhhoa.vn */
+/* Native responsive iframe sizing: Chrome 154+ */
 (function () {
-  const PARENT_ORIGIN = "https://baothanhhoa.vn";
-  const TYPE = "bth:iframe-height";
   const content = document.querySelector(".bth-wrap");
+  if (!content || typeof window.requestResize !== "function") return;
 
-  // Khi mở trực tiếp trên trình duyệt, không cần gửi thông điệp.
-  if (!content || window.parent === window || !("ResizeObserver" in window)) return;
-
-  let lastHeight = 0;
   let scheduled = false;
-
-  function reportHeight() {
-    scheduled = false;
-    const height = Math.ceil(content.getBoundingClientRect().height);
-    if (!Number.isFinite(height) || height < 100 || height === lastHeight) return;
-    lastHeight = height;
-
-    window.parent.postMessage({
-      type: TYPE,
-      height: height,
-      page: "ba-lam-chi-thi-01"
-    }, PARENT_ORIGIN);
-  }
-
-  function scheduleReport() {
+  function requestContentResize() {
     if (scheduled) return;
     scheduled = true;
-    requestAnimationFrame(reportHeight);
+    requestAnimationFrame(() => {
+      scheduled = false;
+      window.requestResize();
+    });
   }
 
-  const resizeObserver = new ResizeObserver(scheduleReport);
-  resizeObserver.observe(content);
+  // Recalculate when responsive layout, fonts, or content dimensions change.
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(requestContentResize);
+    observer.observe(content);
+  }
 
-  window.addEventListener("load", scheduleReport);
-  window.addEventListener("resize", scheduleReport);
-  window.addEventListener("orientationchange", scheduleReport);
+  window.addEventListener("load", requestContentResize, { once: true });
+  window.addEventListener("resize", requestContentResize);
+  window.addEventListener("orientationchange", requestContentResize);
 
   if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(scheduleReport);
+    document.fonts.ready.then(requestContentResize);
   }
 
-  // Gửi ngay lần đầu, sau đó gửi lại khi nội dung thực sự đổi kích thước.
-  scheduleReport();
-  setTimeout(scheduleReport, 300);
-  setTimeout(scheduleReport, 1000);
+  requestContentResize();
 })();
 </script>
 
