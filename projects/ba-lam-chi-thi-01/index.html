@@ -253,5 +253,56 @@ button{font:inherit}
  document.querySelectorAll('.bth-index a').forEach(link=>link.addEventListener('click',e=>{const target=document.querySelector(link.getAttribute('href'));if(target){e.preventDefault();target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}}));
 })();
 </script>
+
+<script>
+/* BTH iframe auto-height: child page -> baothanhhoa.vn */
+(function () {
+  const PARENT_ORIGIN = "https://baothanhhoa.vn";
+  const TYPE = "bth:iframe-height";
+  const content = document.querySelector(".bth-wrap");
+
+  // Khi mở trực tiếp trên trình duyệt, không cần gửi thông điệp.
+  if (!content || window.parent === window || !("ResizeObserver" in window)) return;
+
+  let lastHeight = 0;
+  let scheduled = false;
+
+  function reportHeight() {
+    scheduled = false;
+    const height = Math.ceil(content.getBoundingClientRect().height);
+    if (!Number.isFinite(height) || height < 100 || height === lastHeight) return;
+    lastHeight = height;
+
+    window.parent.postMessage({
+      type: TYPE,
+      height: height,
+      page: "ba-lam-chi-thi-01"
+    }, PARENT_ORIGIN);
+  }
+
+  function scheduleReport() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(reportHeight);
+  }
+
+  const resizeObserver = new ResizeObserver(scheduleReport);
+  resizeObserver.observe(content);
+
+  window.addEventListener("load", scheduleReport);
+  window.addEventListener("resize", scheduleReport);
+  window.addEventListener("orientationchange", scheduleReport);
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(scheduleReport);
+  }
+
+  // Gửi ngay lần đầu, sau đó gửi lại khi nội dung thực sự đổi kích thước.
+  scheduleReport();
+  setTimeout(scheduleReport, 300);
+  setTimeout(scheduleReport, 1000);
+})();
+</script>
+
 </body>
 </html>
