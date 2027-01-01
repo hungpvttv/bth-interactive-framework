@@ -83,6 +83,60 @@ button{font:inherit}
 @media(max-width:760px){.bth-wrap{padding:12px}.bth-hero{padding:25px 21px;border-radius:16px}.bth-hero h1{font-size:clamp(26px,7vw,38px)}.bth-hero-sub{font-size:13px;line-height:1.55}.bth-index{gap:6px}.bth-index a{font-size:11px;padding:7px 10px}.bth-section{margin-top:30px}.bth-section-head{align-items:flex-start}.bth-section-no{flex-basis:36px;height:36px;border-radius:11px}.bth-section-head h2{font-size:18px}.bth-pillars,.bth-mini-grid,.bth-actor-grid{grid-template-columns:1fr}.bth-card-head{padding:12px 14px}.bth-card-body{font-size:13px;padding:13px 15px 15px}.bth-mini{grid-template-columns:40px 1fr;padding:14px}.bth-mini p{font-size:12px}.bth-task-grid{grid-template-columns:1fr}.bth-task-head{padding:12px 14px}.bth-task-body{padding:14px 15px 16px;font-size:13px}.bth-actor{padding:17px}.bth-flow{margin-top:13px}}
 @media(max-width:390px){.bth-wrap{padding:9px}.bth-hero{padding:22px 17px}.bth-kicker{font-size:10px}.bth-hero h1{font-size:27px}.bth-card-head h3,.bth-task-head h3{font-size:13px}.bth-section-head h2{font-size:16px}.bth-hero-note{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bth-reveal{opacity:1;transform:none;transition:none}.bth-card{transition:none}}
+
+/* ===== Hiệu chỉnh theo góp ý: điều hướng, cỡ chữ, điểm nhấn ===== */
+.bth-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:100%}
+.bth-index a{justify-content:center;min-width:0;min-height:62px;padding:12px 10px;border-radius:999px;font-size:clamp(11px,1.2vw,16px);white-space:nowrap;gap:clamp(5px,.8vw,11px);border-color:rgba(244,223,158,.42);background:rgba(255,255,255,.025)}
+.bth-index a span{font-size:clamp(13px,1.5vw,21px);font-weight:900}
+.bth-index a:hover,.bth-index a:focus-visible{background:rgba(229,189,85,.16);border-color:var(--bth-gold);transform:translateY(-2px)}
+.bth-section-no{display:none!important}
+.bth-section-head{gap:0;margin-bottom:18px}
+.bth-section-head h2{font-size:clamp(23px,3.1vw,36px);line-height:1.2}
+.bth-section-head p{font-size:clamp(15px,1.45vw,18px);line-height:1.5;margin-top:6px}
+.bth-card-head h3,.bth-task-head h3{font-size:clamp(16px,1.45vw,19px)}
+.bth-card-body,.bth-task-body{font-size:clamp(15px,1.15vw,16px);line-height:1.72}
+.bth-mini h3,.bth-actor h3{font-size:clamp(15px,1.25vw,17px)}
+.bth-mini p,.bth-actor p{font-size:clamp(14px,1.05vw,15px);line-height:1.72}
+.bth-stat-row{gap:10px;margin-top:16px}
+.bth-stat{position:relative;isolation:isolate;overflow:hidden;min-height:58px;padding:10px 14px;border-radius:12px;background:linear-gradient(135deg,#fff4d5,#f0dfb6);border:1px solid #d9bd78;box-shadow:0 5px 14px rgba(100,17,22,.08);font-size:13px;transition:transform .25s,box-shadow .25s}
+.bth-stat b{font-size:clamp(25px,2.4vw,34px);letter-spacing:-.04em;text-shadow:0 2px 0 #fff7e6}
+.bth-stat:after{content:"";position:absolute;z-index:-1;top:-80%;left:-45%;width:35%;height:260%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,#ffffffa8,transparent);animation:bth-stat-shine 4.2s ease-in-out infinite}
+.bth-stat:hover{transform:translateY(-4px) scale(1.025);box-shadow:0 12px 24px rgba(100,17,22,.16)}
+@keyframes bth-stat-shine{0%,55%{left:-55%}85%,100%{left:140%}}
+.bth-end{position:relative;isolation:isolate;overflow:hidden;margin-top:38px;padding:clamp(28px,4vw,48px) 20px;border:1px solid #caa64e;border-radius:20px;background:linear-gradient(110deg,#f3e4bd 0%,#fff9eb 48%,#f1dfb4 100%);box-shadow:0 12px 30px rgba(100,17,22,.12)}
+.bth-end:before{content:"";position:absolute;z-index:-1;inset:8px;border:1px solid #d9bd78;border-radius:14px;opacity:.7}
+.bth-end:after{content:"";position:absolute;z-index:-1;top:-80%;left:-35%;width:22%;height:260%;transform:rotate(22deg);background:linear-gradient(90deg,transparent,#ffffffb8,transparent);animation:bth-slogan-shine 5s ease-in-out infinite}
+@keyframes bth-slogan-shine{0%,50%{left:-35%}85%,100%{left:125%}}
+.bth-end strong{font-size:clamp(22px,3.4vw,39px);line-height:1.2;letter-spacing:-.025em;color:var(--bth-red-dark);text-shadow:0 2px 0 #fff8e9,0 5px 16px rgba(100,17,22,.12);animation:bth-slogan-glow 3.5s ease-in-out infinite alternate}
+.bth-end span{font-size:clamp(13px,1.3vw,16px);letter-spacing:.14em;margin-top:13px}
+@keyframes bth-slogan-glow{from{filter:drop-shadow(0 0 0 rgba(152,27,36,0))}to{filter:drop-shadow(0 0 9px rgba(152,27,36,.2))}}
+.bth-credit{display:none!important}
+@media(max-width:760px){
+ .bth-index{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:17px}
+ .bth-index a{min-height:48px;padding:7px 3px;font-size:clamp(9px,2.45vw,12px);gap:4px;letter-spacing:-.035em}
+ .bth-index a span{font-size:clamp(11px,3vw,14px)}
+ .bth-section-head{margin-bottom:14px}
+ .bth-section-head h2{font-size:clamp(21px,5.7vw,27px)}
+ .bth-section-head p{font-size:15px}
+ .bth-card-head h3,.bth-task-head h3{font-size:16px}
+ .bth-card-body,.bth-task-body{font-size:15px;line-height:1.7}
+ .bth-mini h3,.bth-actor h3{font-size:16px}
+ .bth-mini p,.bth-actor p{font-size:14.5px;line-height:1.7}
+ .bth-stat{min-height:56px;padding:9px 12px}
+ .bth-stat b{font-size:27px}
+ .bth-end{margin-top:30px;padding:30px 14px;border-radius:16px}
+ .bth-end strong{font-size:clamp(21px,5.6vw,29px)}
+ .bth-end span{font-size:12px;line-height:1.6}
+}
+@media(max-width:360px){
+ .bth-index{gap:3px}
+ .bth-index a{font-size:9px;padding-inline:2px}
+ .bth-index a span{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ .bth-stat:after,.bth-end:after,.bth-end strong{animation:none!important}
+ .bth-stat:hover,.bth-index a:hover{transform:none}
+}
 </style>
 </head>
 <body>
@@ -98,7 +152,7 @@ button{font:inherit}
 </header>
 
 <section class="bth-section" id="bth-pillars">
- <div class="bth-section-head bth-reveal"><span class="bth-section-no">01</span><div><h2>BA TRỤ CỘT HÀNH ĐỘNG</h2><p>Ba yêu cầu xuyên suốt trong chỉ đạo và tổ chức thực hiện.</p></div></div>
+ <div class="bth-section-head bth-reveal"><div><h2>BA TRỤ CỘT HÀNH ĐỘNG</h2><p>Ba yêu cầu xuyên suốt trong chỉ đạo và tổ chức thực hiện.</p></div></div>
  <div class="bth-pillars">
   <article class="bth-card bth-reveal"><div class="bth-card-head"><span class="bth-card-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 9l7-6 7 6M5 15l7 6 7-6"/></svg></span><h3>Làm ngay</h3></div><div class="bth-card-body"><ul><li>Vào việc từ ngày đầu, không chờ sau Tết.</li><li>Nhận văn bản giao việc, trong <strong>01 ngày làm việc</strong> phải giao đến người thực hiện.</li><li>Chia nhiệm vụ ra từng tháng; tháng nào không đạt thì bù ngay tháng sau.</li><li>Không liên hoan đầu xuân, đi lễ hội trong giờ làm việc; không đi chúc Tết cấp trên.</li></ul></div></article>
   <article class="bth-card bth-reveal" data-delay="1"><div class="bth-card-head"><span class="bth-card-icon"><svg viewBox="0 0 24 24"><path d="M12 3 20 7v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="m8 12 2.5 2.5L16 9"/></svg></span><h3>Làm đúng</h3></div><div class="bth-card-body"><ul><li>Việc của cấp nào, cấp đó quyết định và chịu trách nhiệm.</li><li>Vướng mắc đã nêu ở cuộc họp trước thì cuộc họp sau phải báo cáo kết quả xử lý.</li><li>Dân hỏi hồ sơ phải trả lời được: ở khâu nào, ai giải quyết, ngày nào có kết quả.</li><li>Quá hạn thì <strong>người đứng đầu</strong> ký văn bản xin lỗi.</li></ul></div></article>
@@ -108,7 +162,7 @@ button{font:inherit}
 </section>
 
 <section class="bth-section" id="bth-mechanism">
- <div class="bth-section-head bth-reveal"><span class="bth-section-no">02</span><div><h2>CƠ CHẾ TRIỂN KHAI XUYÊN SUỐT</h2><p>Chuẩn hóa quy trình, giảm thủ tục, duy trì hành động liên tục.</p></div></div>
+ <div class="bth-section-head bth-reveal"><div><h2>CƠ CHẾ TRIỂN KHAI XUYÊN SUỐT</h2><p>Chuẩn hóa quy trình, giảm thủ tục, duy trì hành động liên tục.</p></div></div>
  <div class="bth-mini-grid">
   <article class="bth-mini bth-reveal"><span class="bth-mini-mark"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><div><h3>Quy trình hóa, số hóa</h3><p>Mỗi thủ tục, mỗi công việc một quy trình thống nhất từ tỉnh đến xã, phường; thực hiện trên hệ thống, kiểm đếm bằng dữ liệu.</p></div></article>
   <article class="bth-mini bth-reveal" data-delay="1"><span class="bth-mini-mark"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M7 3v6m10-6v6M6 12h12M8 16h8M10 20h4"/></svg></span><div><h3>Cắt giảm hồ sơ, giấy tờ</h3><p>Đã có dữ liệu thì không yêu cầu nộp lại; mỗi hồ sơ chỉ bổ sung 01 lần; rà soát, đề xuất cắt giảm trước 31/3.</p></div></article>
@@ -118,7 +172,7 @@ button{font:inherit}
 </section>
 
 <section class="bth-section" id="bth-tasks">
- <div class="bth-section-head bth-reveal"><span class="bth-section-no">03</span><div><h2>BỐN NHÓM NHIỆM VỤ TRỌNG TÂM</h2><p>Chỉ tiêu, đầu việc và thời hạn cần tập trung thực hiện.</p></div></div>
+ <div class="bth-section-head bth-reveal"><div><h2>BỐN NHÓM NHIỆM VỤ TRỌNG TÂM</h2><p>Chỉ tiêu, đầu việc và thời hạn cần tập trung thực hiện.</p></div></div>
  <div class="bth-task-grid">
   <article class="bth-task bth-reveal"><div class="bth-task-head"><span class="bth-task-number">01</span><span class="bth-task-icon"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 17V9l7-5 7 5v8M9 20v-6h6v6"/><path d="M3 7h4"/></svg></span><h3>Tăng trưởng, đầu tư</h3></div><div class="bth-task-body"><ul><li>Các chủ đầu tư: thanh toán khối lượng đã hoàn thành trong tháng 01.</li><li>Giải ngân 20% quý I, 50% sáu tháng, 70% chín tháng, 100% cả năm.</li><li>Sở Tài chính: trình phương án bù cho quý III trước 15/4.</li><li>Sở Công Thương, BQL KKT Nghi Sơn: đưa 35 dự án lớn hoạt động đúng tiến độ; 279 dự án chậm: tháo gỡ hoặc thu hồi.</li></ul><div class="bth-stat-row"><span class="bth-stat"><b>35</b> dự án lớn</span><span class="bth-stat"><b>279</b> dự án chậm</span><span class="bth-stat"><b>100%</b> giải ngân năm</span></div></div></article>
   <article class="bth-task bth-reveal" data-delay="1"><div class="bth-task-head"><span class="bth-task-number">02</span><span class="bth-task-icon"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6M3 9h18"/></svg></span><h3>Đất đai, mặt bằng</h3></div><div class="bth-task-body"><ul><li>Bàn giao mặt bằng các dự án trọng điểm trước 31/3.</li><li>Bố trí tái định cư trước khi thu hồi đất ở.</li><li>Sở NN&amp;MT, UBND xã, phường: trước 31/3 xử lý dứt điểm việc giao đất không đúng thẩm quyền còn vướng mắc; từng hộ được cấp giấy hoặc trả lời bằng văn bản.</li></ul><div class="bth-stat-row"><span class="bth-stat"><b>31/3</b> mốc xử lý</span></div></div></article>
@@ -129,7 +183,7 @@ button{font:inherit}
 </section>
 
 <section class="bth-section" id="bth-actors">
- <div class="bth-section-head bth-reveal"><span class="bth-section-no">04</span><div><h2>BA CHỦ THỂ CÙNG THỰC HIỆN</h2><p>Chính quyền – Doanh nghiệp – Nhân dân.</p></div></div>
+ <div class="bth-section-head bth-reveal"><div><h2>BA CHỦ THỂ CÙNG THỰC HIỆN</h2><p>Chính quyền – Doanh nghiệp – Nhân dân.</p></div></div>
  <div class="bth-actor-grid">
   <article class="bth-actor bth-reveal"><div class="bth-actor-top"><span class="bth-actor-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M8 10h.01M16 10h.01"/></svg></span><h3>Việc của chính quyền</h3></div><p>Mỗi cán bộ rõ việc được giao, sản phẩm, ngày hoàn thành. Người đứng đầu mỗi tháng ít nhất 01 buổi tại nơi tiếp nhận hồ sơ. Chấp thuận chủ trương đầu tư không quá 07 ngày; đủ điều kiện thì 24 giờ. Hai quý liên tiếp không hoàn thành thì xem xét bố trí lại người đứng đầu.</p></article>
   <article class="bth-actor bth-reveal" data-delay="1"><div class="bth-actor-top"><span class="bth-actor-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6M8 10h.01M16 10h.01"/></svg></span><h3>Việc của doanh nghiệp</h3></div><p>Thực hiện dự án đúng tiến độ đã cam kết; có vướng mắc thì báo ngay; nộp hồ sơ đầy đủ từ lần đầu; nộp thuế, đóng bảo hiểm xã hội đúng hạn; chăm lo người lao động.</p></article>
@@ -138,7 +192,7 @@ button{font:inherit}
 </section>
 
 <div class="bth-end bth-reveal"><strong>LÀM NGAY – LÀM ĐÚNG – LÀM ĐẾN CÙNG</strong><span>THỰC HIỆN QUYẾT LIỆT · ĐỒNG BỘ · XUYÊN SUỐT NĂM 2027</span></div>
-<footer class="bth-credit">Sơ đồ tóm tắt nội dung Chỉ thị số 01/CT-UBND ngày 01/01/2027 của Chủ tịch UBND tỉnh Thanh Hóa.<br>Thiết kế infographic tương tác · Báo Thanh Hóa</footer>
+
 </main>
 <script>
 (function(){
