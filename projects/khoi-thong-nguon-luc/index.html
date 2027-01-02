@@ -15,13 +15,13 @@ body{margin:0;background:#fff;color:var(--ink);font-family:Roboto,Arial,sans-ser
 main{width:100%;max-width:1120px;margin:0 auto;padding:14px 18px 18px}
 .group{padding:20px 0 24px;border-bottom:1px solid var(--line)}
 .group:last-child{border-bottom:0;padding-bottom:4px}
-.lead{margin:0;color:var(--blue);font-size:clamp(34px,4.5vw,48px);font-weight:800;line-height:1.12;letter-spacing:-1.3px;font-variant-numeric:tabular-nums}
-.sublead{margin:7px 0 0;font-size:clamp(19px,2.1vw,23px);line-height:1.35;font-weight:700}
-.description{margin:10px 0 0;color:var(--muted);font-size:clamp(16px,1.7vw,19px);line-height:1.5}
+.lead{margin:0;color:var(--blue);font-size:clamp(42px,5.2vw,58px);font-weight:800;line-height:1.12;letter-spacing:-1.5px;font-variant-numeric:tabular-nums}
+.sublead{margin:9px 0 0;font-size:clamp(23px,2.5vw,28px);line-height:1.35;font-weight:700}
+.description{margin:12px 0 0;color:var(--muted);font-size:clamp(19px,2vw,23px);line-height:1.5}
 .panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
-.panel{min-height:92px;padding:16px 18px;background:var(--blue-pale);border:1px solid #e6ecf6;border-left:4px solid var(--blue);border-radius:9px}
-.panel strong{display:block;color:var(--blue);font-size:clamp(25px,3vw,32px);font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
-.panel span{display:block;margin-top:8px;color:#4f5d73;font-size:clamp(15px,1.6vw,17px);line-height:1.4}
+.panel{min-height:126px;padding:19px 22px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:#eaf0fa;border:1px solid #d5dfef;border-top:5px solid var(--blue);border-radius:10px;box-shadow:0 5px 16px #28488312}
+.panel strong{display:block;color:var(--blue);font-size:clamp(34px,3.7vw,42px);font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.panel span{display:block;margin-top:10px;color:#344967;font-size:clamp(18px,1.9vw,21px);font-weight:600;line-height:1.4}
 .process-panel{margin-top:14px;padding:16px 18px 17px;background:var(--blue-pale);border:1px solid #e6ecf6;border-radius:9px}
 .process-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
 .process-top strong{color:var(--blue);font-size:clamp(26px,3vw,32px);font-weight:800;font-variant-numeric:tabular-nums}
@@ -38,10 +38,10 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:14px 18px 18px}
 .reveal.visible{opacity:1;transform:translateY(0)}
 [data-count]{font-variant-numeric:tabular-nums}
 @media(max-width:620px){
- main{padding:7px 12px 12px}
+ main{padding:9px 12px 14px}.lead{font-size:clamp(36px,8vw,44px)}.sublead{font-size:clamp(20px,4.5vw,24px)}.description{font-size:clamp(17px,3.8vw,20px)}
  .group{padding:17px 0 20px}
  .panels{gap:9px;margin-top:12px}
- .panel{min-height:88px;padding:13px 12px;border-left-width:3px}
+ .panel{min-height:112px;padding:14px 13px;border-top-width:4px}.panel strong{font-size:clamp(27px,5vw,34px)}.panel span{font-size:clamp(15px,3vw,18px)}
  .process-panel{padding:14px 13px}
  .process-top{align-items:flex-start;flex-direction:column;gap:5px}
  .ratio{gap:9px}
@@ -55,22 +55,22 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:14px 18px 18px}
 <body>
 <main>
 <section class="group reveal">
-  <p class="lead">hơn <span data-count="145" data-format="integer">145</span> tỷ đồng</p>
-  <p class="sublead">mỗi năm cho người dân, doanh nghiệp</p>
+  <p class="lead">Hơn <span data-count="145" data-format="integer">145</span> tỷ đồng</p>
+  <p class="sublead">Mỗi năm cho người dân, doanh nghiệp</p>
   <p class="description">Cùng với đó, chỉ riêng việc tái cấu trúc 54 thủ tục hành chính lĩnh vực đất đai đã giúp giảm</p>
   <div class="panels">
-    <div class="panel"><strong data-count="56.1" data-format="percent">56,1%</strong><span>thời gian</span></div>
-    <div class="panel"><strong data-count="58.7" data-format="percent">58,7%</strong><span>chi phí tuân thủ</span></div>
+    <div class="panel"><strong data-count="56.1" data-format="percent">56,1%</strong><span>Thời gian</span></div>
+    <div class="panel"><strong data-count="58.7" data-format="percent">58,7%</strong><span>Chi phí tuân thủ</span></div>
   </div>
 </section>
 <section class="group reveal">
-  <p class="lead">trên <span data-count="770" data-format="integer">770</span> tỷ đồng</p>
-  <p class="sublead">mỗi năm</p>
+  <p class="lead">Trên <span data-count="770" data-format="integer">770</span> tỷ đồng</p>
+  <p class="sublead">Mỗi năm</p>
   <p class="description">Việc chuẩn hóa 3.164 quy trình hành chính, nghiệp vụ chuyên môn dự kiến giúp tiết kiệm</p>
 </section>
 <section class="group reveal">
-  <p class="lead">hơn <span data-count="144000" data-format="thousands">144.000</span> tỷ đồng</p>
-  <p class="sublead">vốn đầu tư và 2.086 ha đất.</p>
+  <p class="lead">Hơn <span data-count="144000" data-format="thousands">144.000</span> tỷ đồng</p>
+  <p class="sublead">Vốn đầu tư và 2.086 ha đất.</p>
   <p class="description">Việc tháo gỡ vướng mắc cho 287/303 dự án tồn đọng, kéo dài đã mở ra cơ hội khơi thông</p>
 </section>
 </main>
