@@ -27,8 +27,9 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
 .panel p strong{color:var(--red-deep);font-weight:800}
 .panel:nth-of-type(3){background:linear-gradient(115deg,#fffaf3 0%,#fff 58%,#fff8f2 100%);border-color:#eee2d1}
 .panel:nth-of-type(3):before{background:linear-gradient(180deg,#a52a2a,#c28f4e,#d7b77d)}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal{opacity:1;transform:none;animation:rise-in .65s cubic-bezier(.2,.7,.2,1) both}
+.hero{animation-delay:.05s}.panel:nth-of-type(2){animation-delay:.18s}.panel:nth-of-type(3){animation-delay:.32s}.panel:nth-of-type(4){animation-delay:.46s}
+@keyframes rise-in{from{opacity:.35;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:640px){
  main{padding:14px 12px 20px}
  .hero{padding:5px 5px 20px}
@@ -42,7 +43,7 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
 }
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
- .reveal{opacity:1;transform:none}
+ .reveal{opacity:1;transform:none;animation:none}
 }
 </style>
 </head>
@@ -70,15 +71,10 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
 </main>
 <script>
 (()=>{
- const sections=[...document.querySelectorAll('.reveal')];
- const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- const show=el=>{el.classList.add('visible');if(typeof window.requestResize==='function')window.requestResize()};
- if(reduced||!('IntersectionObserver'in window)){sections.forEach(show)}
- else{
-  const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){show(e.target);io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -3% 0px'});
-  sections.forEach(s=>io.observe(s));
+ if(window.ResizeObserver){
+  const ro=new ResizeObserver(()=>{if(typeof window.requestResize==='function')window.requestResize()});
+  ro.observe(document.querySelector('main'));
  }
- if(window.ResizeObserver){const ro=new ResizeObserver(()=>{if(typeof window.requestResize==='function')window.requestResize()});ro.observe(document.querySelector('main'))}
  window.addEventListener('load',()=>{if(typeof window.requestResize==='function')window.requestResize()});
 })();
 </script>
