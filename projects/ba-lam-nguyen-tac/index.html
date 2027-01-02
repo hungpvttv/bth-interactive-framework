@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="responsive-embedded-sizing" content="allow-origins=https://baothanhhoa.vn https://www.baothanhhoa.vn">
+<title>Ba làm – Làm ngay, Làm đúng, Làm đến cùng</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap');
+:root{--red:#b52d2d;--red-deep:#922323;--red-soft:#fff3f1;--ink:#25252a;--muted:#555b64;--line:#eadbd8;--gold:#c8a66b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
+.hero{text-align:center;padding:8px 12px 27px;position:relative}
+.hero:after{content:"";display:block;width:min(180px,28%);height:3px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--red),var(--gold),transparent);border-radius:4px}
+.hero-kicker{margin:0 0 8px;color:var(--red);font-size:clamp(24px,3vw,31px);font-weight:800;line-height:1.2}
+.hero-title{margin:0;color:var(--red-deep);font-size:clamp(27px,3.8vw,42px);font-weight:800;line-height:1.22;letter-spacing:-.45px}
+.panel{position:relative;overflow:hidden;margin:0 0 20px;padding:27px 30px 29px;border:1px solid #eedbd7;border-radius:15px;background:linear-gradient(115deg,#fff9f7 0%,#fff 58%,#fff8f4 100%);box-shadow:0 7px 22px rgba(100,35,30,.055)}
+.panel:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(180deg,var(--red),#d76a50,var(--gold))}
+.panel:after{content:"";position:absolute;right:-60px;top:-82px;width:230px;height:230px;border:1px solid rgba(181,45,45,.08);border-radius:50%;box-shadow:0 0 0 16px rgba(181,45,45,.025),0 0 0 34px rgba(200,166,107,.035);pointer-events:none}
+.panel-head{position:relative;z-index:1;display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.panel-mark{flex:0 0 42px;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:var(--red);color:#fff;font-size:21px;font-weight:800;box-shadow:0 5px 12px rgba(146,35,35,.18)}
+.panel-title{margin:0;color:var(--red-deep);font-size:clamp(25px,3vw,32px);line-height:1.2;font-weight:800}
+.panel p{position:relative;z-index:1;margin:0;color:#303239;font-size:clamp(19px,2.05vw,23px);line-height:1.72;font-weight:400;text-align:justify}
+.panel p strong{color:var(--red-deep);font-weight:800}
+.panel:nth-of-type(3){background:linear-gradient(115deg,#fffaf3 0%,#fff 58%,#fff8f2 100%);border-color:#eee2d1}
+.panel:nth-of-type(3):before{background:linear-gradient(180deg,#a52a2a,#c28f4e,#d7b77d)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:640px){
+ main{padding:14px 12px 20px}
+ .hero{padding:5px 5px 20px}
+ .hero:after{margin-top:15px}
+ .panel{padding:20px 17px 22px;margin-bottom:14px;border-radius:12px}
+ .panel:before{width:5px}
+ .panel-head{gap:10px;margin-bottom:10px}
+ .panel-mark{flex-basis:34px;width:34px;height:34px;border-radius:10px;font-size:18px}
+ .panel p{font-size:clamp(17px,4.35vw,20px);line-height:1.65;text-align:left}
+ .panel-title{font-size:clamp(22px,5.4vw,27px)}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero reveal">
+    <p class="hero-kicker">Ba làm:</p>
+    <h1 class="hero-title">“Làm ngay” - “Làm đúng” - “Làm đến cùng”</h1>
+  </header>
+
+  <section class="panel reveal">
+    <div class="panel-head"><span class="panel-mark">“</span><h2 class="panel-title">Làm ngay</h2></div>
+    <p><strong>“Làm ngay”</strong> là đề cao giá trị của thời gian và tính chủ động. Việc đã rõ thì làm ngay, không chờ văn bản đôn đốc, không chờ hướng dẫn thêm, không chờ sau Tết. Trong 1 ngày làm việc kể từ khi nhận văn bản giao nhiệm vụ, người đứng đầu phải giao đến người trực tiếp thực hiện, xác định rõ sản phẩm và ngày hoàn thành. Nhiệm vụ của cả năm phải chia ra từng tháng; tháng nào không đạt thì phải bù ngay trong tháng tiếp theo.</p>
+  </section>
+
+  <section class="panel reveal">
+    <div class="panel-head"><span class="panel-mark">“</span><h2 class="panel-title">Làm đúng</h2></div>
+    <p><strong>“Làm đúng”</strong> là đúng thẩm quyền, đúng quy định, đúng thời hạn. Đẩy nhanh tiến độ phải song hành với kỷ luật, kỷ cương; việc pháp luật giao cho cấp nào, cấp đó quyết định và chịu trách nhiệm. Vướng mắc phải được báo cáo cùng phương án xử lý và ngày hoàn thành. Hồ sơ đủ điều kiện phải giải quyết ngay, không giữ đến ngày cuối của thời hạn; hồ sơ quá hạn, người đứng đầu cơ quan giải quyết phải trực tiếp ký văn bản xin lỗi.</p>
+  </section>
+
+  <section class="panel reveal">
+    <div class="panel-head"><span class="panel-mark">“</span><h2 class="panel-title">Làm đến cùng</h2></div>
+    <p><strong>“Làm đến cùng”</strong> là đặt trách nhiệm công vụ ở điểm cuối của mỗi nhiệm vụ. Chỉ thị xác định nhiệm vụ chỉ được coi là hoàn thành khi có kết quả kiểm chứng được. Mặt bằng chỉ được tính là đã bàn giao khi nhà thầu đủ điều kiện thi công; công trình hoàn thành khi đủ điều kiện đưa vào sử dụng; hồ sơ giải quyết xong khi người dân, doanh nghiệp đã nhận được kết quả.</p>
+  </section>
+</main>
+<script>
+(()=>{
+ const sections=[...document.querySelectorAll('.reveal')];
+ const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const show=el=>{el.classList.add('visible');if(typeof window.requestResize==='function')window.requestResize()};
+ if(reduced||!('IntersectionObserver'in window)){sections.forEach(show)}
+ else{
+  const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){show(e.target);io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -3% 0px'});
+  sections.forEach(s=>io.observe(s));
+ }
+ if(window.ResizeObserver){const ro=new ResizeObserver(()=>{if(typeof window.requestResize==='function')window.requestResize()});ro.observe(document.querySelector('main'))}
+ window.addEventListener('load',()=>{if(typeof window.requestResize==='function')window.requestResize()});
+})();
+</script>
+</body>
+</html>
