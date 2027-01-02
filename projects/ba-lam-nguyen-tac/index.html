@@ -12,7 +12,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font-family:Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
+main{width:100%;max-width:1120px;margin:0 auto;padding:8px 22px 30px}
 .hero{text-align:center;padding:8px 12px 27px;position:relative}
 .hero:after{content:"";display:block;width:min(180px,28%);height:3px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--red),var(--gold),transparent);border-radius:4px}
 .hero-kicker{margin:0 0 8px;color:var(--red);font-size:clamp(24px,3vw,31px);font-weight:800;line-height:1.2}
@@ -29,10 +29,10 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
 .panel:nth-of-type(3){background:linear-gradient(115deg,#fffaf3 0%,#fff 58%,#fff8f2 100%);border-color:#eee2d1}
 .panel:nth-of-type(3):before{background:linear-gradient(180deg,#a52a2a,#c28f4e,#d7b77d)}
 .reveal{opacity:1;transform:none;animation:rise-in .65s cubic-bezier(.2,.7,.2,1) both}
-.hero{animation-delay:.05s}.panel:nth-of-type(2){animation-delay:.18s}.panel:nth-of-type(3){animation-delay:.32s}.panel:nth-of-type(4){animation-delay:.46s}
+.panel:nth-of-type(1){animation-delay:.05s}.panel:nth-of-type(2){animation-delay:.2s}.panel:nth-of-type(3){animation-delay:.35s}
 @keyframes rise-in{from{opacity:.35;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:640px){
- main{padding:14px 12px 20px}
+ main{padding:8px 12px 20px}
  .hero{padding:5px 5px 20px}
  .hero:after{margin-top:15px}
  .panel{padding:20px 17px 22px;margin-bottom:14px;border-radius:12px}
@@ -50,11 +50,6 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
 </head>
 <body>
 <main>
-  <header class="hero reveal">
-    <p class="hero-kicker">BA LÀM:</p>
-    <h1 class="hero-title">“LÀM NGAY” - “LÀM ĐÚNG” - “LÀM ĐẾN CÙNG”</h1>
-  </header>
-
   <section class="panel reveal">
     <div class="panel-head"><span class="panel-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.2 2.8 5.8 13h5.1l-.4 8.2L18.2 11h-5.1l.1-8.2Z"/></svg></span></div>
     <p><strong>“Làm ngay”</strong> là đề cao giá trị của thời gian và tính chủ động. Việc đã rõ thì làm ngay, không chờ văn bản đôn đốc, không chờ hướng dẫn thêm, không chờ sau Tết. Trong 1 ngày làm việc kể từ khi nhận văn bản giao nhiệm vụ, người đứng đầu phải giao đến người trực tiếp thực hiện, xác định rõ sản phẩm và ngày hoàn thành. Nhiệm vụ của cả năm phải chia ra từng tháng; tháng nào không đạt thì phải bù ngay trong tháng tiếp theo.</p>
