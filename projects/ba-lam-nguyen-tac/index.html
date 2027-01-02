@@ -21,7 +21,8 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
 .panel:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(180deg,var(--red),#d76a50,var(--gold))}
 .panel:after{content:"";position:absolute;right:-60px;top:-82px;width:230px;height:230px;border:1px solid rgba(181,45,45,.08);border-radius:50%;box-shadow:0 0 0 16px rgba(181,45,45,.025),0 0 0 34px rgba(200,166,107,.035);pointer-events:none}
 .panel-head{position:relative;z-index:1;display:flex;align-items:center;gap:14px;margin:0 0 14px}
-.panel-mark{flex:0 0 42px;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:var(--red);color:#fff;font-size:21px;font-weight:800;box-shadow:0 5px 12px rgba(146,35,35,.18)}
+.panel-mark{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border-radius:15px;background:var(--red);color:#fff;box-shadow:0 5px 12px rgba(146,35,35,.18)}
+.panel-mark svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .panel-title{margin:0;color:var(--red-deep);font-size:clamp(25px,3vw,32px);line-height:1.2;font-weight:800}
 .panel p{position:relative;z-index:1;margin:0;color:#303239;font-size:clamp(21px,2.25vw,25px);line-height:1.68;font-weight:400;text-align:justify}
 .panel p strong{color:var(--red-deep);font-weight:800}
@@ -37,7 +38,7 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
  .panel{padding:20px 17px 22px;margin-bottom:14px;border-radius:12px}
  .panel:before{width:5px}
  .panel-head{gap:10px;margin-bottom:10px}
- .panel-mark{flex-basis:34px;width:34px;height:34px;border-radius:10px;font-size:18px}
+ .panel-mark{flex-basis:48px;width:48px;height:48px;border-radius:12px}.panel-mark svg{width:25px;height:25px}
  .panel p{font-size:clamp(18px,4.6vw,21px);line-height:1.62;text-align:left}
  .panel-title{font-size:clamp(22px,5.4vw,27px)}
 }
@@ -55,17 +56,17 @@ main{width:100%;max-width:1120px;margin:0 auto;padding:24px 22px 30px}
   </header>
 
   <section class="panel reveal">
-    <div class="panel-head"><span class="panel-mark">“</span><h2 class="panel-title">Làm ngay</h2></div>
+    <div class="panel-head"><span class="panel-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.2 2.8 5.8 13h5.1l-.4 8.2L18.2 11h-5.1l.1-8.2Z"/></svg></span></div>
     <p><strong>“Làm ngay”</strong> là đề cao giá trị của thời gian và tính chủ động. Việc đã rõ thì làm ngay, không chờ văn bản đôn đốc, không chờ hướng dẫn thêm, không chờ sau Tết. Trong 1 ngày làm việc kể từ khi nhận văn bản giao nhiệm vụ, người đứng đầu phải giao đến người trực tiếp thực hiện, xác định rõ sản phẩm và ngày hoàn thành. Nhiệm vụ của cả năm phải chia ra từng tháng; tháng nào không đạt thì phải bù ngay trong tháng tiếp theo.</p>
   </section>
 
   <section class="panel reveal">
-    <div class="panel-head"><span class="panel-mark">“</span><h2 class="panel-title">Làm đúng</h2></div>
+    <div class="panel-head"><span class="panel-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L19.5 7.5"/></svg></span></div>
     <p><strong>“Làm đúng”</strong> là đúng thẩm quyền, đúng quy định, đúng thời hạn. Đẩy nhanh tiến độ phải song hành với kỷ luật, kỷ cương; việc pháp luật giao cho cấp nào, cấp đó quyết định và chịu trách nhiệm. Vướng mắc phải được báo cáo cùng phương án xử lý và ngày hoàn thành. Hồ sơ đủ điều kiện phải giải quyết ngay, không giữ đến ngày cuối của thời hạn; hồ sơ quá hạn, người đứng đầu cơ quan giải quyết phải trực tiếp ký văn bản xin lỗi.</p>
   </section>
 
   <section class="panel reveal">
-    <div class="panel-head"><span class="panel-mark">“</span><h2 class="panel-title">Làm đến cùng</h2></div>
+    <div class="panel-head"><span class="panel-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V4m0 1c5-4 9 3 14-1v10c-5 4-9-3-14 1"/></svg></span></div>
     <p><strong>“Làm đến cùng”</strong> là đặt trách nhiệm công vụ ở điểm cuối của mỗi nhiệm vụ. Chỉ thị xác định nhiệm vụ chỉ được coi là hoàn thành khi có kết quả kiểm chứng được. Mặt bằng chỉ được tính là đã bàn giao khi nhà thầu đủ điều kiện thi công; công trình hoàn thành khi đủ điều kiện đưa vào sử dụng; hồ sơ giải quyết xong khi người dân, doanh nghiệp đã nhận được kết quả.</p>
   </section>
 </main>
